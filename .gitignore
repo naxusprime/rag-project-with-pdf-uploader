@@ -1,0 +1,5 @@
+# Virtual Environment
+ankit/
+
+# The ChromaDB folder (your vector db)
+local-rag/
